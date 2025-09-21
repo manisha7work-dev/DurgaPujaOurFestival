@@ -1,0 +1,448 @@
+/* ===========================
+   General Styles
+=========================== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #000000;
+  
+}
+
+/* Tricolor Gradient (for festive text) */
+.tricolor-text {
+  background: linear-gradient(to right, #f44333, #FFFFFF, #fffa6d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: #fdf330;
+}
+
+/* */
+.text {
+  background: linear-gradient(to right, #ec5156, #def367);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: #040404;
+}
+
+
+/* ===========================
+   Navbar
+=========================== */
+.navbar {
+  background-color: #000000; /* match general site bg */
+  padding: 1rem 2rem;
+}
+
+/* Navbar brand (logo + title) */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #fdf330; /* fallback color if gradient doesn't render */
+  background: linear-gradient(to right, #f44333, #FFFFFF, #fffa6d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: #ffffff; /* default white for contrast */
+  transition: all 0.3s ease;
+  font-weight: 500;
+  margin-left: 0.5rem;
+}
+
+.navbar-nav .nav-link:hover {
+  background: linear-gradient(to right, #ec5156, #def367);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Active link */
+.nav-link.active {
+  color: #fdf330;
+}
+
+/* Toggler button color */
+.navbar-toggler {
+  border-color: #fdf330; /* optional: border of the button */
+}
+
+/* Hamburger bars */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgb(253, 243, 48)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
+
+/* ===========================
+   Hero Banner
+=========================== */
+.hero-banner {
+  background-image: url('./Assets/ .jpg'); /* Place your Durga Puja banner */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 76vh;
+  position: relative;
+   display: flex;
+   align-items: center;
+   justify-content: center;    /*horizontal center*/
+   text-align: center;
+}
+
+.hero-banner::after {
+  content: "justified";
+  position: absolute;
+  inset: 0;
+  background: rgba(14, 14, 14, 0.4); /* dark overlay for readability */
+}
+
+.banner-text {
+  bottom: 40px;
+  left: 40px;
+  max-width: 800px;
+  z-index: 10;
+  position: relative;
+  text-align: center;
+
+}
+
+/* ===========================
+   Intro Section
+=========================== */
+#intro-durga-puja h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color:#f0da12;
+}
+
+#intro-durga-puja p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  background-clip: text;
+}
+
+/* ===========================
+   Explore Durga Puja Section
+=========================== */
+#explore-categories h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+#explore-categories .card {
+  border-radius: 15px;
+  background-color: #ffffff;
+  color: #d23232;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  background: transparent;
+}
+
+#explore-categories .card:hover {
+  cursor: pointer;
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(241, 229, 8, 0.96);
+}
+
+#explore-categories .card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+#explore-categories .card-title {
+  color:#f5f6f3;  
+  font-weight: 600;
+  font-size: 1.25rem;
+  
+
+}
+
+#explore-categories .card-text {
+  font-size: 0.85rem;
+}
+
+/* Gradient Border Button */
+.btn.tricolor-border {
+  border-width: 1px;
+  border-style: solid;
+  border-image: linear-gradient(to right, #f5211e, #FFFFFF, #f0da12) 1;
+  color: #e62f0b;
+  transition: 0.3s ease;
+}
+
+.btn.tricolor-border:hover {
+  background: linear-gradient(to right, #e62f0b, #FFFFFF, #f0da12);
+  color: #fdda2c;
+  font-weight: 600;
+  border: none;
+}
+   
+/* --------- About page ------*/
+.heading-text{
+     color: rgb(233, 41, 28);
+}
+/* Section Spacing */
+.about-intro,
+.why-site,
+.india-snapshot,
+.mission-statement,
+.credits-section {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Section Headings */
+h2, h4 {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Card-like Divs */
+.shadow-sm {
+
+  border-radius: 5px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shadow-sm:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Text Centering */
+.text-center p {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Mission Statement */
+.mission-statement {
+  background: rgba(0,0,0,0.15);
+}
+
+/* Credits Section */
+.credits-section {
+  background: rgba(0,0,0,0.15);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+/* Back to Home Button */
+.back-to-home {
+  margin-top: 1rem;
+}
+
+.floating-back-to-home {
+  background: linear-gradient(to right, #ff2626, #fff5f5, #f6ee14);
+  color: #e62f0b;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.floating-back-to-home:hover  {
+  background: #e62f0b;
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+
+/* ================
+      pandel page
+==================*/
+/* Floating Back-to-Home */
+.middle-text{
+    color: rgb(156, 201, 249);
+    display:inline ;
+}
+.floating-back-to-home {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  background: linear-gradient(to right, #ffffff, #fff5f5, #ffffff);
+  color: #e62f0b;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  transition: all 0.3s ease;
+}
+.card-body-color{
+    background: linear-gradient(to right,  #e40e0e , #e616ca);
+    -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+}
+.floating-back-to-home:hover {
+  background: #e62f0b;
+  color: #f9c10a;
+  transform: scale(1.05);
+}
+
+
+
+/* ===========================
+  Blog page
+=========================== */
+section {
+  padding: 60px 0;
+}
+
+.intro {
+  background: url('../assets/images/travel/puja-banner.jpg') center/cover no-repeat;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+.intro::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* overlay for readability */
+}
+
+.intro .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* ===========================
+   Floating Back to Home Button
+=========================== */
+.floating-back-to-home {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: #000000;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s, background 0.3s;
+}
+
+.floating-back-to-home:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #dd2476, #ff512f);
+}
+
+/* ===========================
+   Card & Gallery Styling
+=========================== */
+.shadow-sm {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.shadow-sm:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+img.rounded {
+  border-radius: 10px;
+}
+
+
+/* ===========================
+   Card & Gallery Styling
+=========================== */
+.card {
+  background: #111; /* keeps it matching with your black theme */
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.1);
+}
+
+
+/* ===========================
+   Food- Page
+=========================== */ 
+
+/* Street Food of Bengal Section */
+.street-food-bengal h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+.street-food-bengal p {
+  font-size: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.street-food-bengal .row {
+  margin-bottom: 2rem; /* adds space between rows */
+}
+
+.street-food-bengal .card {
+  background-color: #121212;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.street-food-bengal .card:hover {
+  cursor: pointer;
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(255, 153, 51, 0.4);
+}
+
+.street-food-bengal .card-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+
+
+.street-food-bengal .card img {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+
+
+
+
+
+/* ===========================
+   Footer
+=========================== */
+footer {
+  background-color: #000000;
+  color: #FFFFFF;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer mb-3 {
+  color: #f30606;
+  text-decoration: none;
+}
+
+footer mb-3:hover {
+  color: #fef1f1;
+}
