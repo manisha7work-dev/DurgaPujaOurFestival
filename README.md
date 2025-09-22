@@ -7,7 +7,7 @@ This project captures the spirit of the celebration — pandals, traditions, rit
 
 ## 🌐 Live Demo
 
-👉 [View Website](https://68d04b92315e7f1b4b573b8d--radiant-croissant-f8d949.netlify.app/)  
+👉 [View Website](https://radiant-croissant-f8d949.netlify.app/)  
 
 ---
 
