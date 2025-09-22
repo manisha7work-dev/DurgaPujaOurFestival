@@ -41,7 +41,8 @@
             // Init AOS again after navbar loads
             AOS.refresh();
         });
-//Footer
+               
+        //Footer
     fetch('../components/footer.html')
         .then(res => res.text())
         .then(data => {

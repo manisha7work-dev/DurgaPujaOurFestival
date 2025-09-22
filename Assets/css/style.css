@@ -61,10 +61,12 @@ html, body {
   -webkit-text-fill-color: transparent;
 }
 
-/* Active link */
-.nav-link.active {
-  color: #fdf330;
+ .nav-link.active {
+  color: #f21f1f !important;
+  background-color: transparent !important;
+  font-weight: 600;
 }
+
 
 /* Toggler button color */
 .navbar-toggler {
@@ -82,7 +84,6 @@ html, body {
    Hero Banner
 =========================== */
 .hero-banner {
-  background-image: url('./Assets/ .jpg'); /* Place your Durga Puja banner */
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -294,14 +295,14 @@ h2, h4 {
 
 
 /* ===========================
-  Blog page
+  Cultural & Rituals page
 =========================== */
 section {
   padding: 60px 0;
 }
 
 .intro {
-  background: url('../assets/images/travel/puja-banner.jpg') center/cover no-repeat;
+
   min-height: 70vh;
   display: flex;
   align-items: center;
@@ -438,11 +439,144 @@ footer {
   text-align: center;
 }
 
-footer mb-3 {
-  color: #f30606;
-  text-decoration: none;
+
+
+
+
+
+
+
+/* ===========================
+   Media Queries (Responsive)
+=========================== */
+
+/* Tablets (≤ 992px) */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 0.8rem 1.5rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+
+  .navbar-nav .nav-link {
+    margin-left: 0.3rem;
+    font-size: 0.95rem;
+  }
+
+  .hero-banner {
+    height: 60vh;
+  }
+
+  .banner-text {
+    max-width: 600px;
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+
+  #intro-durga-puja h2,
+  #explore-categories h2,
+  .street-food-bengal h2 {
+    font-size: 2rem;
+  }
 }
 
-footer mb-3:hover {
-  color: #fef1f1;
+/* Mobiles (≤ 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0.6rem 1rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+
+  .hero-banner {
+    height: 50vh;
+  }
+
+  .banner-text {
+    max-width: 500px;
+    font-size: 0.9rem;
+    padding: 0 10px;
+  }
+
+  #intro-durga-puja h2,
+  #explore-categories h2,
+  .street-food-bengal h2 {
+    font-size: 1.75rem;
+  }
+
+  #intro-durga-puja p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .card img {
+    height: 160px;
+  }
+
+  .floating-back-to-home {
+    font-size: 0.9rem;
+    padding: 8px 14px;
+    bottom: 15px;
+    right: 15px;
+  }
 }
+
+/* Small Mobiles (≤ 576px) */
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .hero-banner {
+    height: 45vh;
+  }
+
+  .banner-text {
+    max-width: 90%;
+    font-size: 0.85rem;
+    padding: 0 5px;
+  }
+
+  #intro-durga-puja h2,
+  #explore-categories h2,
+  .street-food-bengal h2 {
+    font-size: 1.5rem;
+  }
+
+  #intro-durga-puja p {
+    font-size: 0.9rem;
+  }
+
+  .card {
+    margin-bottom: 1rem;
+  }
+
+  .card img {
+    height: 140px;
+  }
+
+  .floating-back-to-home {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  footer {
+    font-size: 0.85rem;
+    padding: 15px 0;
+  }
+
+}
+body{
+  overflow-x: hidden;
+}
+
+.container{
+  overflow-x: hidden;
+}
+
